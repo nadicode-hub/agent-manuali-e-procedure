@@ -1,0 +1,142 @@
+{
+  "jobs": [
+    {
+      "id": "4d1a8e3f5c01",
+      "name": "Breve intervista operativa per documentare un processo",
+      "prompt": "Scegli il processo critico ancora non documentato con priorità più alta in procedure/lacune.md, come dice la skill intervista-esperti-e-passaggio-consegne. Invia al referente indicato una proposta di breve intervista da 10 minuti con al massimo 3 domande concrete basate su un caso reale, le eccezioni e cosa succede quando qualcosa va storto (anche rispondendo con una nota vocale). Se la lista lacune è vuota, proponi 2 processi ad alto rischio di dipendenza da una sola persona.",
+      "skills": [
+        "intervista-esperti-e-passaggio-consegne",
+        "redazione-procedure-e-checklist"
+      ],
+      "skill": "intervista-esperti-e-passaggio-consegne",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * 2,4",
+        "display": "0 10 * * 2,4"
+      },
+      "schedule_display": "0 10 * * 2,4",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:15:00.000000+01:00",
+      "next_run_at": "2026-12-03T10:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "5e2b9f4a6d12",
+      "name": "Controllo mensile procedure da rivedere e lacune aperte",
+      "prompt": "Esegui il controllo mensile dell'archivio procedure come dice la skill aggiornamento-e-coerenza-manuali: segnala le procedure non revisionate da oltre 6 mesi, eventuali contraddizioni tra due manuali, le bozze ancora in attesa di approvazione dell'esperto e le prime 5 lacune critiche in procedure/lacune.md. Prepara un riepilogo breve con il prossimo passo per ogni responsabile.",
+      "skills": [
+        "aggiornamento-e-coerenza-manuali"
+      ],
+      "skill": "aggiornamento-e-coerenza-manuali",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 1 * *",
+        "display": "0 9 1 * *"
+      },
+      "schedule_display": "0 9 1 * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:15:01.000000+01:00",
+      "next_run_at": "2027-01-01T09:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "6f3c0a5b7e23",
+      "name": "Avanzamento inserimento nuovi colleghi",
+      "prompt": "Controlla i percorsi di inserimento attivi in procedure/inserimenti/ come dice la skill inserimento-nuovi-colleghi: per ogni nuovo collega indica a che punto è della checklist dei 30 giorni, quali passi sono fermi, quali domande ricorrenti ha fatto la settimana scorsa e se quelle domande hanno rivelato una procedura mancante o poco chiara da integrare. Se non ci sono inserimenti attivi, dillo in una riga.",
+      "skills": [
+        "inserimento-nuovi-colleghi",
+        "aggiornamento-e-coerenza-manuali"
+      ],
+      "skill": "inserimento-nuovi-colleghi",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1",
+        "display": "0 9 * * 1"
+      },
+      "schedule_display": "0 9 * * 1",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:15:02.000000+01:00",
+      "next_run_at": "2026-12-07T09:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-12-01T09:15:03.000000+01:00"
+}

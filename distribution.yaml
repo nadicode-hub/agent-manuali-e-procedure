@@ -1,0 +1,14 @@
+name: manuali-e-procedure
+version: 1.0.0
+description: 'The operational manuals and SOP specialist of an Italian SMB: interviews senior staff and founders in short practical sessions to turn decades of know-how, decision rules and exceptions into clear living manuals, checklists and 30-day new-hire onboarding paths, keeping procedures consistent and up to date.'
+author: nadicode
+license: Proprietary
+distribution_owned:
+- SOUL.md
+- config.yaml
+- cron/jobs.json
+- skills/aggiornamento-e-coerenza-manuali
+- skills/inserimento-nuovi-colleghi
+- skills/intervista-esperti-e-passaggio-consegne
+- skills/onboarding-manuali-e-procedure
+- skills/redazione-procedure-e-checklist
