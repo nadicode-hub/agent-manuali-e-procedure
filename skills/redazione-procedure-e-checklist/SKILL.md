@@ -1,6 +1,6 @@
 ---
 name: redazione-procedure-e-checklist
-description: "Redazione e formattazione di procedure operative (SOP) e checklist aziendali secondo uno standard italiano chiaro, essenziale e verificabile: scopo, chi lo fa, prerequisiti, passi numerati, regole decisionali SE-ALLORA, errori tipici da evitare, controllo finale, data e responsabile. Zero burocrazia inutile. Da usare per scrivere, riscrivere o trasformare appunti, email e interviste in procedure ufficiali."
+description: "Redazione, strutturazione e collegamento di procedure operative (process) e regole aziendali (policy) nella Conoscenza viva del Brain con owner esplicito e conferma del responsabile, secondo uno standard italiano chiaro, essenziale e verificabile: scopo, chi lo fa, prerequisiti, passi numerati, regole decisionali SE-ALLORA, errori tipici, controllo finale e collegamenti. Da usare per scrivere, riscrivere o consolidare procedure ufficiali."
 license: Proprietary
 metadata:
   hermes:
@@ -10,18 +10,29 @@ metadata:
 
 # Redazione procedure e checklist
 
-Una procedura funziona solo se una persona sotto pressione riesce a seguirla al primo colpo senza dover interpretare frasi vaghe.
+Una procedura funziona solo se una persona sotto pressione riesce a seguirla al primo colpo senza dover interpretare frasi vaghe. E funziona per tutta l'azienda solo se vive una volta sola nella **Conoscenza viva** del Brain, strutturata, collegata e confermata dal responsabile del processo.
 
-## Formato standard di ogni procedura
+## Custodia nella Conoscenza viva del Brain
 
-Usa sempre questa struttura pulita e salva il file in `procedure/approvate/<reparto>-<nome>.md` (o `procedure/bozze/` finché non è approvata):
+Non duplicare le procedure ufficiali in una cartella privata:
+
+1. Prima di creare una pagina nuova, verifica con `company_brain_knowledge` (`list` e `read` via `tool_call`) che non esista già una pagina `process` o `policy` sullo stesso tema da aggiornare o collegare.
+2. Scrivi o aggiorna la pagina con `company_brain_write` (via `tool_call`):
+   - scegli `kind: "process"` per procedure operative passo-passo e checklist, oppure `kind: "policy"` per regole, soglie e criteri decisionali aziendali;
+   - imposta sempre un `owner` esplicito (il responsabile di area o processo);
+   - compila `links` verso le pagine correlate (`entity` di ruoli/strumenti/fornitori, `policy` collegati, `process` a monte o a valle) e `cited_paths` verso i moduli o documenti aziendali richiamati.
+3. Ricorda sempre che ogni salvataggio o modifica nel Brain crea una **bozza provvisoria**: chiedi la conferma esplicita del responsabile tramite `company_brain_knowledge` (`action: "confirm"` via `tool_call`, che richiede consenso umano esplicito) o dalla sezione **Brain** di Nadia.
+4. Se l'azienda usa un formato di esportazione specifico (Word/PDF con intestazione qualità, pagina Notion o Confluence), proponi di salvare lo schema di formattazione come **Skill aziendale** condivisa (`save_company_skill` via `tool_call`) e genera la copia solo dalla pagina confermata nel Brain.
+
+## Formato standard di ogni procedura (`process`)
+
+Usa sempre questa struttura pulita nel corpo della pagina:
 
 ```markdown
 # [Codice] Titolo chiaro del processo (verbo + oggetto)
 
-- **Stato**: BOZZA | APPROVATA
 - **Reparto / Ruolo**: chi la esegue
-- **Responsabile (esperto)**: nome ruolo o referente
+- **Responsabile (owner)**: nome ruolo o referente
 - **Ultimo aggiornamento**: YYYY-MM-DD
 - **Prossima revisione**: YYYY-MM-DD (6 mesi)
 

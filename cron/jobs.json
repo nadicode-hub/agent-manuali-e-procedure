@@ -3,7 +3,7 @@
     {
       "id": "4d1a8e3f5c01",
       "name": "Breve intervista operativa per documentare un processo",
-      "prompt": "Scegli il processo critico ancora non documentato con priorità più alta in procedure/lacune.md, come dice la skill intervista-esperti-e-passaggio-consegne. Invia al referente indicato una proposta di breve intervista da 10 minuti con al massimo 3 domande concrete basate su un caso reale, le eccezioni e cosa succede quando qualcosa va storto (anche rispondendo con una nota vocale). Se la lista lacune è vuota, proponi 2 processi ad alto rischio di dipendenza da una sola persona.",
+      "prompt": "Scegli il processo critico ancora non documentato nella Conoscenza viva del Brain con priorità più alta in procedure/lacune.md, come dice la skill intervista-esperti-e-passaggio-consegne. Invia al referente indicato una proposta di breve intervista da 10 minuti con al massimo 3 domande concrete basate su un caso reale, le eccezioni e cosa succede quando qualcosa va storto (anche rispondendo con una nota vocale). Se la lista lacune è vuota, proponi 2 processi ad alto rischio di dipendenza da una sola persona.",
       "skills": [
         "intervista-esperti-e-passaggio-consegne",
         "redazione-procedure-e-checklist"
@@ -48,8 +48,8 @@
     },
     {
       "id": "5e2b9f4a6d12",
-      "name": "Controllo mensile procedure da rivedere e lacune aperte",
-      "prompt": "Esegui il controllo mensile dell'archivio procedure come dice la skill aggiornamento-e-coerenza-manuali: segnala le procedure non revisionate da oltre 6 mesi, eventuali contraddizioni tra due manuali, le bozze ancora in attesa di approvazione dell'esperto e le prime 5 lacune critiche in procedure/lacune.md. Prepara un riepilogo breve con il prossimo passo per ogni responsabile.",
+      "name": "Controllo mensile procedure, coerenza Brain e miglioramenti",
+      "prompt": "Esegui il controllo mensile delle pagine process e policy nella Conoscenza viva del Brain e dei manuali collegati come dice la skill aggiornamento-e-coerenza-manuali: segnala le procedure non revisionate da oltre 6 mesi, eventuali contraddizioni tra pagine del Brain o con manuali esterni, le bozze provvisorie ancora in attesa di conferma del responsabile, pagine senza responsabile esplicito e le prime 5 lacune critiche in procedure/lacune.md. Rileggi anche procedure/miglioramenti-osservati.md: per i temi con almeno 2 episodi reali datati non ancora decisi nel Brain, proponi al responsabile di processo al massimo 1-3 miglioramenti concreti.",
       "skills": [
         "aggiornamento-e-coerenza-manuali"
       ],
@@ -94,7 +94,7 @@
     {
       "id": "6f3c0a5b7e23",
       "name": "Avanzamento inserimento nuovi colleghi",
-      "prompt": "Controlla i percorsi di inserimento attivi in procedure/inserimenti/ come dice la skill inserimento-nuovi-colleghi: per ogni nuovo collega indica a che punto è della checklist dei 30 giorni, quali passi sono fermi, quali domande ricorrenti ha fatto la settimana scorsa e se quelle domande hanno rivelato una procedura mancante o poco chiara da integrare. Se non ci sono inserimenti attivi, dillo in una riga.",
+      "prompt": "Controlla i percorsi di inserimento attivi in procedure/inserimenti/ e le procedure collegate nella Conoscenza viva del Brain come dice la skill inserimento-nuovi-colleghi: per ogni nuovo collega indica a che punto è della checklist dei 30 giorni, quali passi sono fermi, quali domande ricorrenti ha fatto la settimana scorsa e se quelle domande hanno rivelato una procedura mancante o poco chiara da integrare. Se non ci sono inserimenti attivi, dillo in una riga.",
       "skills": [
         "inserimento-nuovi-colleghi",
         "aggiornamento-e-coerenza-manuali"
@@ -138,5 +138,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-01T09:15:03.000000+01:00"
+  "updated_at": "2026-12-02T12:00:00.000000+01:00"
 }
