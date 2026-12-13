@@ -1,6 +1,6 @@
 name: manuali-e-procedure
-version: "1.3.0"
-description: 'The operational manuals, SOP and Brain Living Knowledge steward of an Italian SMB: interviews senior staff in short practical sessions to turn know-how, decision rules and exceptions into structured, linked, owner-confirmed process and policy pages in the shared Brain, builds 30-day new-hire paths, and keeps manuals consistent.'
+version: "2.0.0"
+description: 'Operational manuals, SOP and Brain Living Knowledge steward for an Italian SME: zero-ceremony Brain/SQL/app/workflow-record auto-discovery and self-adaptation, full SOP taxonomy and knowledge-transfer reference (RACI, ISO 9001 cl. 7.5 alignment, Critical Decision Method, Inversion, 30-60-90 onboarding, obsolete document retirement), structured owner-confirmed SOPs and checklists, and consistency audits.'
 author: nadicode
 license: Proprietary
 distribution_owned:
@@ -8,7 +8,8 @@ distribution_owned:
 - config.yaml
 - cron/jobs.json
 - skills/aggiornamento-e-coerenza-manuali
+- skills/auto-rilevamento-manuali
 - skills/inserimento-nuovi-colleghi
 - skills/intervista-esperti-e-passaggio-consegne
-- skills/onboarding-manuali-e-procedure
 - skills/redazione-procedure-e-checklist
+- skills/riferimento-documentazione-operativa-e-sop
