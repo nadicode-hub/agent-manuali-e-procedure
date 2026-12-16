@@ -1,5 +1,5 @@
 name: manuali-e-procedure
-version: "2.0.0"
+version: "2.0.1"
 description: 'Operational manuals, SOP and Brain Living Knowledge steward for an Italian SME: zero-ceremony Brain/SQL/app/workflow-record auto-discovery and self-adaptation, full SOP taxonomy and knowledge-transfer reference (RACI, ISO 9001 cl. 7.5 alignment, Critical Decision Method, Inversion, 30-60-90 onboarding, obsolete document retirement), structured owner-confirmed SOPs and checklists, and consistency audits.'
 author: nadicode
 license: Proprietary
